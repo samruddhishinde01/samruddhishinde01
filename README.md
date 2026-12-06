@@ -25,7 +25,7 @@
 - [Business Performance Diagnosis](https://github.com/samruddhishinde01/Business-Performance-Diagnosis)
 - [Loan Default Risk Analysis](https://github.com/samruddhishinde01/Loan-Default-Risk-Analysis)
 - [Parking Management & Revenue Analysis](https://github.com/samruddhishinde01/Parking-Management-Revenue-Analysis)
-- [HR Analytics – Employee Attrition Analysis](https://github.com/samruddhishinde01/HR-Analytics-Employee-Attrition-Analysis)
+- [Inventory Optimization & Warehouse Efficiency Analysis]()
 
 ### 📈 GitHub Activity
 
