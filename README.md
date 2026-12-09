@@ -44,3 +44,11 @@ I continuously practice data analytics and work on projects to improve my techni
 
 ### 🤝 Connect With Me
 - [LinkedIn](https://www.linkedin.com/in/samruddhi-shinde01/)
+
+  
+## 📈 GitHub Statistics
+
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=samruddhishinde01&show_icons=true&theme=tokyonight" height="160"/>
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=samruddhishinde01&layout=compact&theme=tokyonight" height="160"/>
+</p>
