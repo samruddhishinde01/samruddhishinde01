@@ -1,6 +1,5 @@
 <h1 align="center">Hi 👋, I'm Samruddhi Shinde</h1>
 <h3 align="center">Aspiring Data Analyst | BCA Graduate</h3>
----
 <p align="center">
   Passionate about Data Analytics, Data Visualization and uncovering meaningful insights from data.
 </p>
@@ -14,7 +13,6 @@
 
 
 ## 🛠️ Technical Skills
----
 <h2 align="center">🛠️ Technical Skills</h2>
 
 <table align="center">
