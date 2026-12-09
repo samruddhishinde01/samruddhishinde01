@@ -73,3 +73,95 @@ I continuously practice data analytics and work on projects to improve my techni
 - [LinkedIn](https://www.linkedin.com/in/samruddhi-shinde01/)
 
   
+# Hi 👋, I'm Samruddhi Shinde
+
+### Aspiring Data Analyst | BCA Graduate (2026)
+
+<p align="center">
+  <i>Turning raw data into meaningful insights through analysis, visualization, and business intelligence.</i>
+</p>
+
+---
+
+## 👩‍💻 About Me
+
+* 🎓 BCA Graduate (2026)
+* 📊 Passionate about Data Analytics and Business Intelligence.
+* 🔍 Interested in exploring datasets, identifying trends, and discovering actionable insights.
+* 💡 Enjoy solving business problems through data-driven analysis.
+* 🌱 Continuously improving my technical and analytical skills through hands-on projects.
+
+---
+
+## 🛠️ Technical Skills
+
+<p align="center">
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/python/python-original.svg" width="55" height="55" alt="Python"/>
+  &nbsp;&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/mysql/mysql-original.svg" width="55" height="55" alt="MySQL"/>
+  &nbsp;&nbsp;
+  <img src="https://img.icons8.com/color/96/microsoft-excel-2019--v1.png" width="55" height="55" alt="Excel"/>
+  &nbsp;&nbsp;
+  <img src="https://img.icons8.com/color/96/power-bi.png" width="55" height="55" alt="Power BI"/>
+  &nbsp;&nbsp;
+  <img src="https://img.icons8.com/color/96/tableau-software.png" width="55" height="55" alt="Tableau"/>
+  &nbsp;&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/pandas/pandas-original.svg" width="55" height="55" alt="Pandas"/>
+  &nbsp;&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/numpy/numpy-original.svg" width="55" height="55" alt="NumPy"/>
+</p>
+
+**Additional Tools:** Matplotlib | Jupyter Notebook | MySQL Workbench | Microsoft Excel
+
+---
+
+## 📂 Featured Projects
+
+### 📊 Business Performance Diagnosis
+
+Analyzed business performance data to identify profitability challenges, evaluate key metrics, and uncover opportunities for improvement.
+
+🔗 [View Project](https://github.com/samruddhishinde01/Business-Performance-Diagnosis)
+
+### 💳 Loan Default Risk Analysis
+
+Performed data analysis to understand loan default patterns, assess borrower risk, and identify factors associated with loan defaults.
+
+🔗 [View Project](https://github.com/samruddhishinde01/Loan-Default-Risk-Analysis)
+
+### 🚗 Parking Management & Revenue Analysis
+
+Explored parking operations and revenue data to identify usage patterns, analyze revenue performance, and generate business insights.
+
+🔗 [View Project](https://github.com/samruddhishinde01/Parking-Management-Revenue-Analysis)
+
+### 📦 Inventory Optimization & Warehouse Efficiency Analysis
+
+Analyzed inventory levels, stockout risks, holding costs, and warehouse efficiency to identify opportunities for inventory optimization.
+
+🔗 [View Project](https://github.com/samruddhishinde01/Inventory-Optimization-Warehouse-Efficiency-Analysis)
+
+---
+
+## 📈 Current Learning Goals
+
+* Building end-to-end Data Analytics projects.
+* Improving SQL and Python problem-solving skills.
+* Creating interactive dashboards using Power BI and Tableau.
+* Developing business understanding and analytical thinking.
+
+---
+
+## 🤝 Connect With Me
+
+<p align="left">
+  <a href="https://www.linkedin.com/in/samruddhi-shinde01/" target="_blank">
+    <img src="https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
+  </a>
+</p>
+
+---
+
+<p align="center">
+  <i>⭐ Always learning, exploring data, and turning insights into impact.</i>
+</p>
