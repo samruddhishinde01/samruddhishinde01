@@ -24,11 +24,40 @@
 </p>
 
 
-## 🛠️ Technical Skills
+<h2 align="center">🛠️ Technical Skills</h2>
 
-<p align="left">
-  <img src="https://skillicons.dev/icons?i=python,mysql,excel,powerbi,tableau,pandas,numpy" />
-</p>
+<table align="center">
+  <tr>
+    <td align="center" width="120">
+      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/python/python-original.svg" width="60" height="60" alt="Python" />
+      <br /><sub><b>Python</b></sub>
+    </td>
+    <td align="center" width="120">
+      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/mysql/mysql-original.svg" width="60" height="60" alt="MySQL" />
+      <br /><sub><b>MySQL</b></sub>
+    </td>
+    <td align="center" width="120">
+      <img src="https://img.icons8.com/color/96/microsoft-excel-2019--v1.png" width="60" height="60" alt="Microsoft Excel" />
+      <br /><sub><b>Excel</b></sub>
+    </td>
+    <td align="center" width="120">
+      <img src="https://img.icons8.com/color/96/power-bi.png" width="60" height="60" alt="Power BI" />
+      <br /><sub><b>Power BI</b></sub>
+    </td>
+    <td align="center" width="120">
+      <img src="https://img.icons8.com/color/96/tableau-software.png" width="60" height="60" alt="Tableau" />
+      <br /><sub><b>Tableau</b></sub>
+    </td>
+    <td align="center" width="120">
+      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/pandas/pandas-original.svg" width="60" height="60" alt="Pandas" />
+      <br /><sub><b>Pandas</b></sub>
+    </td>
+    <td align="center" width="120">
+      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/numpy/numpy-original.svg" width="60" height="60" alt="NumPy" />
+      <br /><sub><b>NumPy</b></sub>
+    </td>
+  </tr>
+</table>
 **Tools & Technologies:**
 
 - Excel
