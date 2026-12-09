@@ -30,7 +30,8 @@
 - Pandas & NumPy
 - Power BI
 - Tableau
-- 
+- Matplotlib
+  
 ### 📂 My Projects
 
 - [Business Performance Diagnosis](https://github.com/samruddhishinde01/Business-Performance-Diagnosis)
