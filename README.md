@@ -5,7 +5,11 @@
   Passionate about Data Analytics, Data Visualization and uncovering meaningful insights from data.
 </p>
 
----
+## 🛠️ Technical Skills
+
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=python,mysql,excel,powerbi,tableau,pandas,numpy" />
+</p>
 
 ### 👩‍💻 About Me
 - 🎓 BCA Graduate (2026)
