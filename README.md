@@ -1,6 +1,6 @@
 <h1 align="center">Hi 👋, I'm Samruddhi Shinde</h1>
 <h3 align="center">Aspiring Data Analyst | BCA Graduate</h3>
-
+---
 <p align="center">
   Passionate about Data Analytics, Data Visualization and uncovering meaningful insights from data.
 </p>
@@ -14,6 +14,7 @@
 
 
 ## 🛠️ Technical Skills
+---
 <h2 align="center">🛠️ Technical Skills</h2>
 
 <table align="center">
@@ -48,6 +49,7 @@
     </td>
   </tr>
 </table>
+
 **Tools & Technologies:**
 
 - Excel
@@ -58,62 +60,6 @@
 - Tableau
 - Matplotlib
   
-### 📂 My Projects
-
-- [Business Performance Diagnosis](https://github.com/samruddhishinde01/Business-Performance-Diagnosis)
-- [Loan Default Risk Analysis](https://github.com/samruddhishinde01/Loan-Default-Risk-Analysis)
-- [Parking Management & Revenue Analysis](https://github.com/samruddhishinde01/Parking-Management-Revenue-Analysis)
-- [Inventory Optimization & Warehouse Efficiency Analysis](https://github.com/samruddhishinde01/Inventory-Optimization-Warehouse-Efficiency-Analysis)
-
-### 📈 GitHub Activity
-
-I continuously practice data analytics and work on projects to improve my technical and analytical skills.
-
-### 🤝 Connect With Me
-- [LinkedIn](https://www.linkedin.com/in/samruddhi-shinde01/)
-
-  
-# Hi 👋, I'm Samruddhi Shinde
-
-### Aspiring Data Analyst | BCA Graduate (2026)
-
-<p align="center">
-  <i>Turning raw data into meaningful insights through analysis, visualization, and business intelligence.</i>
-</p>
-
----
-
-## 👩‍💻 About Me
-
-* 🎓 BCA Graduate (2026)
-* 📊 Passionate about Data Analytics and Business Intelligence.
-* 🔍 Interested in exploring datasets, identifying trends, and discovering actionable insights.
-* 💡 Enjoy solving business problems through data-driven analysis.
-* 🌱 Continuously improving my technical and analytical skills through hands-on projects.
-
----
-
-## 🛠️ Technical Skills
-
-<p align="center">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/python/python-original.svg" width="55" height="55" alt="Python"/>
-  &nbsp;&nbsp;
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/mysql/mysql-original.svg" width="55" height="55" alt="MySQL"/>
-  &nbsp;&nbsp;
-  <img src="https://img.icons8.com/color/96/microsoft-excel-2019--v1.png" width="55" height="55" alt="Excel"/>
-  &nbsp;&nbsp;
-  <img src="https://img.icons8.com/color/96/power-bi.png" width="55" height="55" alt="Power BI"/>
-  &nbsp;&nbsp;
-  <img src="https://img.icons8.com/color/96/tableau-software.png" width="55" height="55" alt="Tableau"/>
-  &nbsp;&nbsp;
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/pandas/pandas-original.svg" width="55" height="55" alt="Pandas"/>
-  &nbsp;&nbsp;
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/numpy/numpy-original.svg" width="55" height="55" alt="NumPy"/>
-</p>
-
-**Additional Tools:** Matplotlib | Jupyter Notebook | MySQL Workbench | Microsoft Excel
-
----
 
 ## 📂 Featured Projects
 
