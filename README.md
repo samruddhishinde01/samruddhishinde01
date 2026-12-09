@@ -13,13 +13,24 @@
 - 🌱 Learning and improving my skills through practical projects
 - 🔍 Enjoy cleaning data, analyzing patterns and creating dashboards
 
-### 🛠️ Technical Skills
+
+## 🛠️ Technical Skills
+
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=python,mysql,excel" />
+  <img src="https://skillicons.dev/icons?i=pandas,numpy" />
+  <img src="https://skillicons.dev/icons?i=powerbi" />
+</p>
+
+**Tools & Technologies:**
+
 - Excel
-- SQL (MySQL)
+- MySQL
 - Python
+- Pandas & NumPy
 - Power BI
 - Tableau
-
+- 
 ### 📂 My Projects
 
 - [Business Performance Diagnosis](https://github.com/samruddhishinde01/Business-Performance-Diagnosis)
