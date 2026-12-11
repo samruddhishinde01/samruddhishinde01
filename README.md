@@ -85,6 +85,12 @@ Analyzed inventory levels, stockout risks, holding costs, and warehouse efficien
 
 🔗 [View Project](https://github.com/samruddhishinde01/Inventory-Optimization-Warehouse-Efficiency-Analysis)
 
+### 🛒 Cart Abandonment Pattern Analysis
+
+Analyzed checkout drop-off patterns, customer behaviour, payment failures, and potential revenue loss to identify opportunities for improving purchase completion.
+
+🔗 [View Project](https://github.com/samruddhishinde01/Cart-Abandonment-Pattern-Analysis)
+
 ---
 
 ## 📈 Current Learning Goals
