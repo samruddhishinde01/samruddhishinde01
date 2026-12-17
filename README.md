@@ -1,111 +1,132 @@
 <h1 align="center">Hi 👋, I'm Samruddhi Shinde</h1>
-<h3 align="center">Aspiring Data Analyst | BCA Graduate</h3>
+
+<h3 align="center">
+Aspiring Data Analyst | BCA Graduate
+</h3>
+
 <p align="center">
-  Passionate about Data Analytics, Data Visualization and uncovering meaningful insights from data.
+Passionate about transforming raw data into meaningful insights,
+identifying business trends, and building data-driven solutions.
 </p>
 
+<p align="center">
+  <a href="https://www.linkedin.com/in/samruddhi-shinde01/">
+    <img src="https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
+  </a>
+</p>
 
-### 👩‍💻 About Me
+---
+
+## 👩‍💻 About Me
+
 - 🎓 BCA Graduate (2026)
-- 📊 Interested in Data Analytics and Business Intelligence
-- 🌱 Learning and improving my skills through practical projects
-- 🔍 Enjoy cleaning data, analyzing patterns and creating dashboards
+- 📊 Aspiring Data Analyst with an interest in Business Intelligence
+- 🔍 Focused on data cleaning, exploratory analysis, and data visualization
+- 📈 Interested in solving business problems through data-driven insights
+- 💻 Building practical analytics projects using SQL, Python, Excel, Power BI, and Tableau
 
+---
 
 ## 🛠️ Technical Skills
-<h2 align="center">🛠️ Technical Skills</h2>
 
 <table align="center">
-  <tr>
-    <td align="center" width="120">
-      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/python/python-original.svg" width="60" height="60" alt="Python" />
-      <br /><sub><b>Python</b></sub>
-    </td>
-    <td align="center" width="120">
-      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/mysql/mysql-original.svg" width="60" height="60" alt="MySQL" />
-      <br /><sub><b>MySQL</b></sub>
-    </td>
-    <td align="center" width="120">
-      <img src="https://img.icons8.com/color/96/microsoft-excel-2019--v1.png" width="60" height="60" alt="Microsoft Excel" />
-      <br /><sub><b>Excel</b></sub>
-    </td>
-    <td align="center" width="120">
-      <img src="https://img.icons8.com/color/96/power-bi.png" width="60" height="60" alt="Power BI" />
-      <br /><sub><b>Power BI</b></sub>
-    </td>
-    <td align="center" width="120">
-      <img src="https://img.icons8.com/color/96/tableau-software.png" width="60" height="60" alt="Tableau" />
-      <br /><sub><b>Tableau</b></sub>
-    </td>
-    <td align="center" width="120">
-      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/pandas/pandas-original.svg" width="60" height="60" alt="Pandas" />
-      <br /><sub><b>Pandas</b></sub>
-    </td>
-    <td align="center" width="120">
-      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/numpy/numpy-original.svg" width="60" height="60" alt="NumPy" />
-      <br /><sub><b>NumPy</b></sub>
-    </td>
-  </tr>
+<tr>
+  <td align="center" width="110">
+    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/python/python-original.svg" width="50" alt="Python"/>
+    <br><b>Python</b>
+  </td>
+
+  <td align="center" width="110">
+    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/mysql/mysql-original.svg" width="50" alt="MySQL"/>
+    <br><b>MySQL</b>
+  </td>
+
+  <td align="center" width="110">
+    <img src="https://img.icons8.com/color/96/microsoft-excel-2019--v1.png" width="50" alt="Excel"/>
+    <br><b>Excel</b>
+  </td>
+
+  <td align="center" width="110">
+    <img src="https://img.icons8.com/color/96/power-bi.png" width="50" alt="Power BI"/>
+    <br><b>Power BI</b>
+  </td>
+
+  <td align="center" width="110">
+    <img src="https://img.icons8.com/color/96/tableau-software.png" width="50" alt="Tableau"/>
+    <br><b>Tableau</b>
+  </td>
+
+  <td align="center" width="110">
+    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/pandas/pandas-original.svg" width="50" alt="Pandas"/>
+    <br><b>Pandas</b>
+  </td>
+
+  <td align="center" width="110">
+    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/numpy/numpy-original.svg" width="50" alt="NumPy"/>
+    <br><b>NumPy</b>
+  </td>
+</tr>
 </table>
 
-**Tools & Technologies:**
+**Core Competencies**
 
-- Excel
-- MySQL
-- Python
-- Pandas & NumPy
-- Power BI
-- Tableau
-- Matplotlib
-  
+- Data Cleaning & Preprocessing
+- Exploratory Data Analysis (EDA)
+- SQL Queries & Data Manipulation
+- Data Visualization & Dashboard Development
+- Business Metrics & KPI Analysis
 
-## 📂 Featured Projects
+**Additional Tools:** Matplotlib
+
+---
+
+## 🚀 Featured Projects
 
 ### 📊 Business Performance Diagnosis
+Analyzed business performance to evaluate revenue,
+profitability, and key business metrics.
 
-Analyzed business performance data to identify profitability challenges, evaluate key metrics, and uncover opportunities for improvement.
-
-🔗 [View Project](https://github.com/samruddhishinde01/Business-Performance-Diagnosis)
+**Focus:** Business Performance | Profitability Analysis | KPIs
 
 ### 💳 Loan Default Risk Analysis
+Explored borrower data to identify loan default patterns
+and factors associated with financial risk.
 
-Performed data analysis to understand loan default patterns, assess borrower risk, and identify factors associated with loan defaults.
-
-🔗 [View Project](https://github.com/samruddhishinde01/Loan-Default-Risk-Analysis)
+**Focus:** Financial Analytics | Risk Analysis | EDA
 
 ### 🚗 Parking Management & Revenue Analysis
+Analyzed parking utilization, operational patterns,
+and revenue performance to generate business insights.
 
-Explored parking operations and revenue data to identify usage patterns, analyze revenue performance, and generate business insights.
+**Focus:** Revenue Analysis | Operational Analytics
 
-🔗 [View Project](https://github.com/samruddhishinde01/Parking-Management-Revenue-Analysis)
+### 📦 Inventory Optimization & Warehouse Efficiency
+Evaluated inventory levels, stockout risks, holding costs,
+and warehouse efficiency.
 
-### 📦 Inventory Optimization & Warehouse Efficiency Analysis
-
-Analyzed inventory levels, stockout risks, holding costs, and warehouse efficiency to identify opportunities for inventory optimization.
-
-🔗 [View Project](https://github.com/samruddhishinde01/Inventory-Optimization-Warehouse-Efficiency-Analysis)
+**Focus:** Supply Chain Analytics | Inventory Management
 
 ### 🛒 Cart Abandonment Pattern Analysis
+Investigated customer checkout behavior, payment failures,
+and potential revenue loss.
 
-Analyzed checkout drop-off patterns, customer behaviour, payment failures, and potential revenue loss to identify opportunities for improving purchase completion.
-
-🔗 [View Project](https://github.com/samruddhishinde01/Cart-Abandonment-Pattern-Analysis)
-
----
-
-## 📈 Current Learning Goals
-
-* Building end-to-end Data Analytics projects.
-* Improving SQL and Python problem-solving skills.
-* Creating interactive dashboards using Power BI and Tableau.
-* Developing business understanding and analytical thinking.
+**Focus:** E-commerce Analytics | Customer Behavior
 
 ---
 
-## 🤝 Connect With Me
+## 🎯 Currently Focusing On
 
-<p align="left">
-  <a href="https://www.linkedin.com/in/samruddhi-shinde01/" target="_blank">
+- Building end-to-end Data Analytics projects
+- Strengthening SQL and Python problem-solving
+- Developing interactive Power BI and Tableau dashboards
+- Improving business understanding and analytical thinking
+
+---
+
+## 🤝 Let's Connect
+
+<p>
+  <a href="https://www.linkedin.com/in/samruddhi-shinde01/">
     <img src="https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
   </a>
 </p>
@@ -113,5 +134,5 @@ Analyzed checkout drop-off patterns, customer behaviour, payment failures, and p
 ---
 
 <p align="center">
-  <i>⭐ Always learning, exploring data, and turning insights into impact.</i>
+  <i>⭐ Turning Data into Insights | Learning, Analyzing & Growing</i>
 </p>
