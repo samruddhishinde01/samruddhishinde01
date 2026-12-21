@@ -4,7 +4,7 @@
   Passionate about Data Analytics, Data Visualization and uncovering meaningful insights from data.
 </p>
 <p align="center">
-  📄 <a href="https://github.com/samruddhishinde01/samruddhishinde01/blob/main/Resume.pdf">View My Resume</a>
+  📄 <a href="https://github.com/samruddhishinde01/samruddhishinde01.github.io/blob/main/Samruddhi%20Shinde%20Resume.pdf">View My Resume</a>
 </p>
 
 ### 👩‍💻 About Me
