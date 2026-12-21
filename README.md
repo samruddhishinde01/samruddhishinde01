@@ -12,7 +12,7 @@
 - 🔍 Enjoy cleaning data, analyzing patterns and creating dashboards
 
 
-## 🛠️ Technical Skills
+
 <h2 align="center">🛠️ Technical Skills</h2>
 
 <table align="center">
