@@ -111,70 +111,37 @@ I enjoy working with datasets, identifying meaningful patterns, solving business
 
 ---
 
-## 📂 Featured Data Analytics Projects
+## 📂 Featured Projects
 
-### 📊 1. Business Performance Diagnosis
+### 📊 Business Performance Diagnosis
 
-Analyzed business performance data to identify operational and financial challenges.
+Analyzed business performance data to identify profitability challenges, evaluate key metrics, and uncover opportunities for improvement.
 
-**Key Focus Areas:**
-- Revenue and Profitability Analysis
-- Business Performance Evaluation
-- KPI Analysis
-- Identifying Improvement Opportunities
-- Data-Driven Business Insights
+🔗 View Project)
 
----
+### 💳 Loan Default Risk Analysis
 
-### 💳 2. Loan Default Risk Analysis
+Performed data analysis to understand loan default patterns, assess borrower risk, and identify factors associated with loan defaults.
 
-Analyzed loan and borrower data to understand default patterns and financial risk.
+🔗 View Project)
 
-**Key Focus Areas:**
-- Loan Default Trends
-- Borrower Risk Assessment
-- Financial Data Analysis
-- Risk Factor Identification
-- Business Insights
+### 🚗 Parking Management & Revenue Analysis
 
----
+Explored parking operations and revenue data to identify usage patterns, analyze revenue performance, and generate business insights.
 
-### 🚗 3. Parking Management & Revenue Analysis
+🔗 View Project)
 
-Explored parking operations and revenue data to understand business performance.
+### 📦 Inventory Optimization & Warehouse Efficiency Analysis
 
-**Key Focus Areas:**
-- Parking Utilization
-- Revenue Analysis
-- Operational Performance
-- Parking Usage Patterns
-- Business Insights
+Analyzed inventory levels, stockout risks, holding costs, and warehouse efficiency to identify opportunities for inventory optimization.
 
----
+🔗 View Project)
 
-### 📦 4. Inventory Optimization & Warehouse Efficiency Analysis
+### 🛒 Cart Abandonment Pattern Analysis
 
-Analyzed inventory and warehouse data to identify opportunities for improving efficiency.
+Analyzed checkout drop-off patterns, customer behaviour, payment failures, and potential revenue loss to identify opportunities for improving purchase completion.
 
-**Key Focus Areas:**
-- Inventory Level Analysis
-- Stockout Risk Identification
-- Holding Cost Analysis
-- Warehouse Efficiency
-- Inventory Optimization
-
----
-
-### 🛒 5. Cart Abandonment Pattern Analysis
-
-Analyzed e-commerce customer behavior to understand checkout abandonment patterns.
-
-**Key Focus Areas:**
-- Customer Behavior Analysis
-- Checkout Drop-off Patterns
-- Payment Failure Analysis
-- Potential Revenue Loss
-- Purchase Conversion Improvement
+🔗 View Project)
 
 ---
 
