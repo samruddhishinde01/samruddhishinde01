@@ -111,25 +111,7 @@ I enjoy working with datasets, identifying meaningful patterns, solving business
 
 ---
 
-## 📂 Featured Projects
 
-### 📊 Business Performance Diagnosis
-
-Analyzed business performance data to identify profitability challenges, evaluate key metrics, and uncover opportunities for improvement.
-
-🔗 View Project)
-
-### 💳 Loan Default Risk Analysis
-
-Performed data analysis to understand loan default patterns, assess borrower risk, and identify factors associated with loan defaults.
-
-🔗 View Project)
-
-### 🚗 Parking Management & Revenue Analysis
-
-Explored parking operations and revenue data to identify usage patterns, analyze revenue performance, and generate business insights.
-
-🔗 View Project)
 
 ### 📦 Inventory Optimization & Warehouse Efficiency Analysis
 
