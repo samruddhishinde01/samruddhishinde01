@@ -110,20 +110,37 @@ I enjoy working with datasets, identifying meaningful patterns, solving business
 | Version Control | GitHub |
 
 ---
+## 📂 Featured Projects
 
+### 📊 Business Performance Diagnosis
 
+Analyzed business performance data to identify profitability challenges, evaluate key metrics, and uncover opportunities for improvement.
+
+[🔗 View Project](https://github.com/samruddhishinde01/Business-Performance-Diagnosis)
+
+### 💳 Loan Default Risk Analysis
+
+Performed data analysis to understand loan default patterns, assess borrower risk, and identify factors associated with loan defaults.
+
+[🔗 View Project](https://github.com/samruddhishinde01/Loan-Default-Risk-Analysis)
+
+### 🚗 Parking Management & Revenue Analysis
+
+Explored parking operations and revenue data to identify usage patterns, analyze revenue performance, and generate business insights.
+
+[🔗 View Project](https://github.com/samruddhishinde01/Parking-Management-Revenue-Analysis)
 
 ### 📦 Inventory Optimization & Warehouse Efficiency Analysis
 
 Analyzed inventory levels, stockout risks, holding costs, and warehouse efficiency to identify opportunities for inventory optimization.
 
-🔗 View Project)
+[🔗 View Project](https://github.com/samruddhishinde01/Inventory-Optimization-Warehouse-Efficiency-Analysis)
 
 ### 🛒 Cart Abandonment Pattern Analysis
 
 Analyzed checkout drop-off patterns, customer behaviour, payment failures, and potential revenue loss to identify opportunities for improving purchase completion.
 
-🔗 View Project)
+[🔗 View Project](https://github.com/samruddhishinde01/Cart-Abandonment-Pattern-Analysis)
 
 ---
 
