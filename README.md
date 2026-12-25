@@ -1,7 +1,7 @@
 <h1 align="center">Hi 👋, I'm Samruddhi Shinde</h1>
 
 <h3 align="center">
-  📊 Aspiring Data Analyst | BCA Graduate | Data Analytics Enthusiast
+    Aspiring Data Analyst | BCA Graduate | Data Analytics Enthusiast
 </h3>
 
 <p align="center">
@@ -144,7 +144,7 @@ Analyzed checkout drop-off patterns, customer behaviour, payment failures, and p
 
 ---
 
-## 🎯 Career Objectives
+##  Career Objectives
 
 My goal is to begin my professional career as a Data Analyst, where I can apply my analytical and technical skills to solve real-world business problems.
 
